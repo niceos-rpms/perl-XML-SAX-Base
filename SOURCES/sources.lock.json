@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "XML-SAX-Base-1.09.tar.gz",
+      "gost12": "7fcf7651194a975276d044622d5b80a2b3edb7f5baf78aa027cfd2eb560bbb7e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "XML-SAX-Base-1.09.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/G/GR/GRANTM/XML-SAX-Base-1.09.tar.gz",
+      "sha256": "66cb355ba4ef47c10ca738bd35999723644386ac853abbeb5132841f5e8a2ad0",
+      "size": 28215,
+      "token": "https://cpan.metacpan.org/authors/id/G/GR/GRANTM/XML-SAX-Base-1.09.tar.gz",
+      "wanted": "XML-SAX-Base-1.09.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-XML-SAX-Base",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.09-1",
+    "name": "perl-XML-SAX-Base",
+    "release": "1",
+    "version": "1.09"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-XML-SAX-Base.spec",
+    "gost12": "014810e209ac6e6321018e97369bff25a93c2820a7fe969f246a6b5ed098d4b7",
+    "preprocessed_sha256": "7bbed46d043cfa0538ab52b4955e325e44ba6446e1f95cf0a01157222ace0c5a",
+    "sha256": "671f2ef349d1b0f3aa534da059096c2e519a9e0f57705c40b19aa26784d04eb7"
+  }
+}

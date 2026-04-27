@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/XML-SAX-Base"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-XML-SAX-Base",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-XML-SAX-Base"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.09-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "671f2ef349d1b0f3aa534da059096c2e519a9e0f57705c40b19aa26784d04eb7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f57f6187c32d93e70bf538a1af6aff42a7611a42d373140152f48bd110f0172a"
+        }
+      ],
+      "purl": "pkg:rpm/perl-XML-SAX-Base@1.09-1",
+      "type": "library",
+      "version": "1.09-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "66cb355ba4ef47c10ca738bd35999723644386ac853abbeb5132841f5e8a2ad0"
+        }
+      ],
+      "name": "XML-SAX-Base-1.09.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/G/GR/GRANTM/XML-SAX-Base-1.09.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "XML-SAX-Base-1.09.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/XML-SAX-Base"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-XML-SAX-Base",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-XML-SAX-Base"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.09-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "671f2ef349d1b0f3aa534da059096c2e519a9e0f57705c40b19aa26784d04eb7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f57f6187c32d93e70bf538a1af6aff42a7611a42d373140152f48bd110f0172a"
+        }
+      ],
+      "purl": "pkg:rpm/perl-XML-SAX-Base@1.09-1",
+      "type": "library",
+      "version": "1.09-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

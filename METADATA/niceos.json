@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-xml-sax-base:perl-xml-sax-base:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Test::More)"
+    ],
+    "Conflicts": [
+      "perl-XML-SAX < 0.99-1"
+    ],
+    "Requires": [
+      "perl-Test-Harness",
+      "perl-XML-SAX-Base = 1.09-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-XML-SAX-Base@1.09-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f57f6187c32d93e70bf538a1af6aff42a7611a42d373140152f48bd110f0172a",
+  "metadata_format": 2,
+  "package_dir": "perl-XML-SAX-Base",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-XML-SAX-Base.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "XML-SAX-Base-1.09.tar.gz",
+        "gost12": "7fcf7651194a975276d044622d5b80a2b3edb7f5baf78aa027cfd2eb560bbb7e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "XML-SAX-Base-1.09.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/G/GR/GRANTM/XML-SAX-Base-1.09.tar.gz",
+        "sha256": "66cb355ba4ef47c10ca738bd35999723644386ac853abbeb5132841f5e8a2ad0",
+        "size": 28215,
+        "token": "https://cpan.metacpan.org/authors/id/G/GR/GRANTM/XML-SAX-Base-1.09.tar.gz",
+        "wanted": "XML-SAX-Base-1.09.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.09-1",
+    "gost12": "014810e209ac6e6321018e97369bff25a93c2820a7fe969f246a6b5ed098d4b7",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-XML-SAX-Base",
+    "preprocessed_sha256": "7bbed46d043cfa0538ab52b4955e325e44ba6446e1f95cf0a01157222ace0c5a",
+    "release": "1",
+    "sha256": "671f2ef349d1b0f3aa534da059096c2e519a9e0f57705c40b19aa26784d04eb7",
+    "summary": "Base class SAX drivers and filters",
+    "url": "https://metacpan.org/release/XML-SAX-Base",
+    "version": "1.09"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
